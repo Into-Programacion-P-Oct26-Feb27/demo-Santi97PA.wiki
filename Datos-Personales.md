@@ -4,4 +4,6 @@
 * Loja
 ## Especialidad del colegio
 Ciencias, Bachillerato Unificado
+## Edad
+20
 
